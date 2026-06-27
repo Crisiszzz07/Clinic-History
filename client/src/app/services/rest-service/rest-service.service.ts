@@ -8,7 +8,7 @@ import { HttpClient, HttpHeaders } from '@angular/common/http';
 })
 export class RestService {
 
-  private apiUrl = 'http://localhost:3000';
+  private apiUrl = 'https://gisistinfo.unicartagena.edu.co/clinic-api';
 
   constructor(private http: HttpClient) {}
 

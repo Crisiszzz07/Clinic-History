@@ -2,7 +2,7 @@ const express = require('express')
 
 const app = express()
 app.set('port', 3000)
-app.set('address','localhost')
+app.set('address','0.0.0.0')
 
 app.use((req, res, next) => {
     res.header('Access-Control-Allow-Origin', '*');
